@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Model checkpoints & weights
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Experiment logs & temporary artifacts
+wandb/
+outputs/
+checkpoints/
+logs/
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
